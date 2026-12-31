@@ -2,7 +2,7 @@
 const CACHE = 'pop-pop';
 self.addEventListener('install', e => {
   self.skipWaiting();
-  e.waitUntil(caches.open(CACHE).then(c => c.addAll(['./', 'sounds.js', 'manifest.webmanifest', 'icon-180.png', 'icon-512.png'])));
+  e.waitUntil(caches.open(CACHE).then(c => c.addAll(['./', 'sounds.js', 'names.js', 'manifest.webmanifest', 'icon-180.png', 'icon-512.png'])));
 });
 self.addEventListener('activate', e => e.waitUntil(self.clients.claim()));
 self.addEventListener('fetch', e => {
